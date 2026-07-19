@@ -1,6 +1,6 @@
 # tutor_application (TU Wien)
 
-This repository contains my Python project for my application as a tutor for the course *Grundlagen der Programmierung (GdP)* at TU Wien.
+This repository contains my Python project for my application as a tutor at TU Wien.
 
 ## Goals
 
